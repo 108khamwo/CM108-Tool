@@ -95,7 +95,7 @@
                 </div>
                 <h3 class="text-xl font-semibold mb-2">ระบบสร้างภาพปกข่าว</h3>
                 <p class="text-slate-500 text-sm mb-6 flex-grow">เครื่องมืออำนวยความสะดวกในการจัดวางและสร้างภาพหน้าปกข่าวสำหรับเว็บไซต์หรือโซเชียลมีเดีย</p>
-                <a href="https://108khamwo.github.io/CM108Covernews/" target="_blank" class="block w-full text-center bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white font-medium py-2.5 px-4 rounded-lg transition-colors">
+                <a href="https://108khamwo.github.io/CM108Covernews/" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white font-medium py-2.5 px-4 rounded-lg transition-colors">
                     เปิดใช้งานเครื่องมือ
                 </a>
             </div>
@@ -109,7 +109,7 @@
                 </div>
                 <h3 class="text-xl font-semibold mb-2">ระบบรายงานค่าฝุ่น (AQI)</h3>
                 <p class="text-slate-500 text-sm mb-6 flex-grow">ตรวจสอบและรายงานค่าฝุ่นละออง PM2.5 รวบรวมข้อมูลจาก CCDC, Gistda และกรมควบคุมมลพิษ</p>
-                <a href="https://108khamwo.github.io/CM108_AIR/" target="_blank" class="block w-full text-center bg-sky-50 hover:bg-sky-500 text-sky-700 hover:text-white font-medium py-2.5 px-4 rounded-lg transition-colors">
+                <a href="https://108khamwo.github.io/CM108_AIR/" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-sky-50 hover:bg-sky-500 text-sky-700 hover:text-white font-medium py-2.5 px-4 rounded-lg transition-colors">
                     เปิดใช้งานเครื่องมือ
                 </a>
             </div>
@@ -123,7 +123,7 @@
                 </div>
                 <h3 class="text-xl font-semibold mb-2">ระบบจัดการรูปภาพ</h3>
                 <p class="text-slate-500 text-sm mb-6 flex-grow">เครื่องมือสำหรับย่อขนาดไฟล์รูปภาพให้เหมาะสม และระบบดึงลิงก์รูปภาพจากโค้ด HTML</p>
-                <a href="https://108khamwo.github.io/CM108-ToolPic/" target="_blank" class="block w-full text-center bg-indigo-50 hover:bg-indigo-500 text-indigo-700 hover:text-white font-medium py-2.5 px-4 rounded-lg transition-colors">
+                <a href="https://108khamwo.github.io/CM108-ToolPic/" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-indigo-50 hover:bg-indigo-500 text-indigo-700 hover:text-white font-medium py-2.5 px-4 rounded-lg transition-colors">
                     เปิดใช้งานเครื่องมือ
                 </a>
             </div>
@@ -138,7 +138,7 @@
                 </div>
                 <h3 class="text-xl font-semibold mb-2">ระบบรายงานผลเลือกตั้ง</h3>
                 <p class="text-slate-500 text-sm mb-6 flex-grow">ระบบสรุปและแสดงผลการนับคะแนนการเลือกตั้ง แสดงข้อมูลในรูปแบบกราฟและตารางแบบเรียลไทม์</p>
-                <a href="https://108khamwo.github.io/ERreportCM108/" target="_blank" class="block w-full text-center bg-cyan-50 hover:bg-cyan-600 text-cyan-700 hover:text-white font-medium py-2.5 px-4 rounded-lg transition-colors">
+                <a href="https://108khamwo.github.io/ERreportCM108/" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-cyan-50 hover:bg-cyan-600 text-cyan-700 hover:text-white font-medium py-2.5 px-4 rounded-lg transition-colors">
                     เปิดใช้งานเครื่องมือ
                 </a>
             </div>
@@ -161,11 +161,11 @@
                 
                 <!-- Dual Buttons for Live System -->
                 <div class="grid grid-cols-1 min-[400px]:grid-cols-2 gap-3 mt-auto">
-                    <a href="https://108khamwo.github.io/CM108Live" target="_blank" class="flex flex-col items-center justify-center bg-white border-2 border-brand-100 hover:border-brand-500 active:bg-brand-50 text-brand-700 font-medium py-2.5 px-2 rounded-lg transition-all">
+                    <a href="https://108khamwo.github.io/CM108Live" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center bg-white border-2 border-brand-100 hover:border-brand-500 active:bg-brand-50 text-brand-700 font-medium py-2.5 px-2 rounded-lg transition-all">
                         <span class="text-[10px] sm:text-xs uppercase tracking-wider text-slate-400 mb-1">ฝั่งกล้อง</span>
                         <span class="text-sm sm:text-base">ผู้ส่งสัญญาณ</span>
                     </a>
-                    <a href="https://108khamwo.github.io/CM108Live/dashboard" target="_blank" class="flex flex-col items-center justify-center bg-brand-600 hover:bg-brand-700 active:bg-brand-800 text-white font-medium py-2.5 px-2 rounded-lg transition-all shadow-sm">
+                    <a href="https://108khamwo.github.io/CM108Live/dashboard" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center bg-brand-600 hover:bg-brand-700 active:bg-brand-800 text-white font-medium py-2.5 px-2 rounded-lg transition-all shadow-sm">
                         <span class="text-[10px] sm:text-xs uppercase tracking-wider text-brand-200 mb-1">แผงควบคุม</span>
                         <span class="text-sm sm:text-base">ผู้รับสัญญาณ</span>
                     </a>
